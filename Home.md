@@ -20,3 +20,8 @@ kayac-html5-starterのmasterは、極力シンプルであることを優先し�
 
 - デフォルトではひとつのjsしかコンパイルできないbrowserifyの仕様を調整して、複数ビルドに対応させたバージョンです。
 - そういうことしたい場合はwebpackの方が向いてるのではないかという意見もある。
+
+### [feature/awspublish](https://github.com/fnobi/kayac-html5-starter/tree/feature/awspublish)
+
+- s3へのアップロードを行う、`npm run publish`を追加したバージョンです。
+- s3を使うプロジェクトの場合はぜひ導入してみてください。（コマンドラインから直でやるほうが好きな人は止めません）
